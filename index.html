@@ -33,32 +33,55 @@ h3.sec{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--
 #projects{scroll-margin-top:76px}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px;border-top:1px solid var(--line)}
 @media(max-width:760px){.layout{grid-template-columns:1fr;gap:24px;padding-top:24px}aside{position:static;display:flex;gap:16px;align-items:center;flex-wrap:wrap}.avatar{width:80px;height:80px;margin:0}aside ul{width:100%;display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px}aside li{margin:0}h1{font-size:28px}}
+  nav .wrap{padding-top:14px;padding-bottom:14px}
+  main section[id]{scroll-margin-top:76px}
+  .course{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start}
+  .course h4{margin:0;font-size:19px}
+  .course p{color:var(--muted);margin:6px 0 0}
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .card{padding:clamp(18px,4vw,28px);gap:3px}
+  .card h4{font-size:22px;line-height:1.3}
+  .card .links{margin-top:12px;flex-wrap:wrap}
+  .card .links a{display:inline-block;border:1px solid var(--accent);border-radius:6px;padding:6px 12px;font-weight:600}
+  .card .links a:first-child{background:var(--accent);color:var(--bg)}
 </style>
 </head>
 <body id="top">
 <nav aria-label="Main navigation"><div class="wrap">  
 <a class="brand" href="#top">Tina XueZixuan</a>  
-<a href="#projects">Projects</a>
+<a href="#coursework">Coursework</a>
+  <a href="#projects">Projects</a>
 </div></nav>
 <div class="layout">  
 <aside>    
 <img class="avatar" src="IMG_2325.jpg" alt="Tina XueZixuan" width="120" height="120">    
-<div><h2>Tina XueZixuan</h2><p>BBA (Accounting &amp; Finance)<br>Final-year student at HKU</p></div>    
+<div><h2>Tina XueZixuan</h2><p>BBA (Accounting &amp; Finance)<br>Final-year student<br>The University of Hong Kong</p></div>    
 <ul><li><a href="https://github.com/TinaXueZixuan">GitHub</a></li></ul>  
 </aside>  
 <main>    
 <section>      
 <h1>Hi everyone, I'm Tina XueZixuan.</h1>      
-<p class="lead">I'm a final-year BBA (Accounting &amp; Finance) student at HKU. I use R in my coursework, including our group project on patents and stock returns.</p>      
-<ul class="targets"><li>R programming</li></ul>    
+<p class="lead">I'm a final-year BBA (Accounting &amp; Finance) student at the University of Hong Kong. In ACCT3112, I use R to analyse financial data.</p>      
+<ul class="targets"><li>Accounting &amp; Finance</li><li>R programming</li></ul>    
 </section>    
+<section id="coursework">
+  <h3 class="sec">Coursework</h3>
+  <div class="course">
+    <div>
+      <h4>Accounting Data Management and Analytics</h4>
+      <p>In our group project, we used R to match firm-year patent measures to next-year stock returns and compare results across industries.</p>
+    </div>
+    <div class="tags"><span>ACCT3112</span></div>
+  </div>
+</section>
 <section id="projects">      
 <h3 class="sec">Projects</h3>      
 <div class="cards">        
 <article class="card">          
 <h4>Patent Quality versus Patent Quantity</h4>          
 <div class="tags"><span>R</span><span>Firm-level regression</span><span>Fama–French three-factor model</span></div>          
-<p>Which better predicts next-year stock returns: the number of patents a firm receives or the quality of those patents, measured by forward citations? Our group used firm-level regressions and compared risk-adjusted portfolio returns.</p>          
+<p><strong>Question:</strong> Which better predicts next-year stock returns, patent counts or patent quality measured by forward citations?</p>
+<p><strong>Method:</strong> We used firm-level regressions and evaluated risk-adjusted portfolio returns with the Fama–French three-factor model.</p>          
 <p><strong>Finding:</strong> Patent quality had a stronger descriptive relationship with future returns, but the evidence was insufficient to conclude that it statistically outperformed patent quantity.</p>                  
 <div class="links"><a href="https://tinaxuezixuan.github.io/patent-quality-and-stock-returns/">Live report</a><a href="https://github.com/TinaXueZixuan/patent-quality-and-stock-returns">Code on GitHub</a></div>        
 </article>      
